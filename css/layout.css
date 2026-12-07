@@ -1,0 +1,86 @@
+/* START główne klasy */
+.body{
+  font-family: "Amarante", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+a{
+	text-decoration:none !important;
+	color: #fff; ;
+}
+h5 {
+	font-size:32px;
+	padding:50px 0;
+	text-align:center;
+	font-weight: bold;
+}
+h4{
+	text-align: center;
+}
+figcaption{
+	margin-top: 20px;
+	text-align: justify;
+}
+h6{
+	font-weight: bold;
+}
+.text-center{
+	margin-top: 50px;
+	font-size: 17px;
+	font-weight: bold;
+}
+span{
+	text-align: justify;
+}
+.card-text{
+	text-align: center;
+}
+
+.table{
+	margin-top: 20px;
+}
+.opis{
+	margin-left: 10px;
+}
+.naroznik{
+	float: left;
+	margin-left: 30px;
+	margin-bottom: 20px;
+
+}
+.uwaga{
+	color:red;
+	font-weight: bold;
+}
+.contact-link{
+	color: black;
+	text-decoration:none !important;
+}
+.row{
+	margin-top: 20px;
+	margin-bottom: 40px;
+}
+.card{
+	width: 250px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.rounded{
+box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+margin-bottom: 20px;
+}
+h1{
+	text-align: center;
+	font-weight: bold;
+	margin-top: 20px;
+}
+h2{
+	text-align: center;
+	font-weight: bold;
+}
+h3{
+	margin-top: 20px;
+}
+/* End główne klasy */
